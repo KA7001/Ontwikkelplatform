@@ -1,0 +1,5 @@
+# Copy this file to config/local-settings.ps1 and fill in your own GitHub repository.
+# The real local-settings.ps1 file is ignored by git, so personal settings are not shared.
+
+$env:VISMA_CIRCLE_GIT_REMOTE_URL = 'https://github.com/<your-account>/<your-generated-output-repo>.git'
+$env:VISMA_CIRCLE_GIT_BRANCH = 'main'

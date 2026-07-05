@@ -1,0 +1,22 @@
+# Build output
+**/bin/
+**/obj/
+
+# Local runtime data
+data/
+scripts/logs/
+scripts/visma-circle-pids.txt
+config/local-settings.ps1
+.env
+.env.*
+!.env.example
+
+# User/machine specific editor files
+.vs/
+.vscode/
+*.user
+*.suo
+
+# OS noise
+Thumbs.db
+.DS_Store

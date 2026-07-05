@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <PropertyGroup>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\VismaCircle.Contracts\VismaCircle.Contracts.csproj" />
+    <ProjectReference Include="..\VismaCircle.Infrastructure\VismaCircle.Infrastructure.csproj" />
+  </ItemGroup>
+</Project>

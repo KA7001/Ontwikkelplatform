@@ -1,0 +1,70 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VismaCircle.Contracts", "src\VismaCircle.Contracts\VismaCircle.Contracts.csproj", "{A1B74E7B-6EB8-4C68-8E3F-1F16F7A1B001}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VismaCircle.Infrastructure", "src\VismaCircle.Infrastructure\VismaCircle.Infrastructure.csproj", "{A1B74E7B-6EB8-4C68-8E3F-1F16F7A1B002}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VismaCircle.DesignService", "src\VismaCircle.DesignService\VismaCircle.DesignService.csproj", "{A1B74E7B-6EB8-4C68-8E3F-1F16F7A1B003}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VismaCircle.Orchestrator", "src\VismaCircle.Orchestrator\VismaCircle.Orchestrator.csproj", "{A1B74E7B-6EB8-4C68-8E3F-1F16F7A1B004}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VismaCircle.PlannerAgent", "src\VismaCircle.PlannerAgent\VismaCircle.PlannerAgent.csproj", "{A1B74E7B-6EB8-4C68-8E3F-1F16F7A1B005}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VismaCircle.CoderAgent", "src\VismaCircle.CoderAgent\VismaCircle.CoderAgent.csproj", "{A1B74E7B-6EB8-4C68-8E3F-1F16F7A1B006}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VismaCircle.TesterAgent", "src\VismaCircle.TesterAgent\VismaCircle.TesterAgent.csproj", "{A1B74E7B-6EB8-4C68-8E3F-1F16F7A1B007}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VismaCircle.DebugAgent", "src\VismaCircle.DebugAgent\VismaCircle.DebugAgent.csproj", "{A1B74E7B-6EB8-4C68-8E3F-1F16F7A1B008}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VismaCircle.Ui", "src\VismaCircle.Ui\VismaCircle.Ui.csproj", "{A1B74E7B-6EB8-4C68-8E3F-1F16F7A1B009}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A1B74E7B-6EB8-4C68-8E3F-1F16F7A1B001}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A1B74E7B-6EB8-4C68-8E3F-1F16F7A1B001}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A1B74E7B-6EB8-4C68-8E3F-1F16F7A1B001}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A1B74E7B-6EB8-4C68-8E3F-1F16F7A1B001}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A1B74E7B-6EB8-4C68-8E3F-1F16F7A1B002}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A1B74E7B-6EB8-4C68-8E3F-1F16F7A1B002}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A1B74E7B-6EB8-4C68-8E3F-1F16F7A1B002}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A1B74E7B-6EB8-4C68-8E3F-1F16F7A1B002}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A1B74E7B-6EB8-4C68-8E3F-1F16F7A1B003}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A1B74E7B-6EB8-4C68-8E3F-1F16F7A1B003}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A1B74E7B-6EB8-4C68-8E3F-1F16F7A1B003}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A1B74E7B-6EB8-4C68-8E3F-1F16F7A1B003}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A1B74E7B-6EB8-4C68-8E3F-1F16F7A1B004}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A1B74E7B-6EB8-4C68-8E3F-1F16F7A1B004}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A1B74E7B-6EB8-4C68-8E3F-1F16F7A1B004}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A1B74E7B-6EB8-4C68-8E3F-1F16F7A1B004}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A1B74E7B-6EB8-4C68-8E3F-1F16F7A1B005}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A1B74E7B-6EB8-4C68-8E3F-1F16F7A1B005}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A1B74E7B-6EB8-4C68-8E3F-1F16F7A1B005}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A1B74E7B-6EB8-4C68-8E3F-1F16F7A1B005}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A1B74E7B-6EB8-4C68-8E3F-1F16F7A1B006}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A1B74E7B-6EB8-4C68-8E3F-1F16F7A1B006}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A1B74E7B-6EB8-4C68-8E3F-1F16F7A1B006}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A1B74E7B-6EB8-4C68-8E3F-1F16F7A1B006}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A1B74E7B-6EB8-4C68-8E3F-1F16F7A1B007}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A1B74E7B-6EB8-4C68-8E3F-1F16F7A1B007}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A1B74E7B-6EB8-4C68-8E3F-1F16F7A1B007}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A1B74E7B-6EB8-4C68-8E3F-1F16F7A1B007}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A1B74E7B-6EB8-4C68-8E3F-1F16F7A1B008}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A1B74E7B-6EB8-4C68-8E3F-1F16F7A1B008}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A1B74E7B-6EB8-4C68-8E3F-1F16F7A1B008}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A1B74E7B-6EB8-4C68-8E3F-1F16F7A1B008}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A1B74E7B-6EB8-4C68-8E3F-1F16F7A1B009}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A1B74E7B-6EB8-4C68-8E3F-1F16F7A1B009}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A1B74E7B-6EB8-4C68-8E3F-1F16F7A1B009}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A1B74E7B-6EB8-4C68-8E3F-1F16F7A1B009}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
